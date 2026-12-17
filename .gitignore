@@ -1,0 +1,6 @@
+.env
+.env.*
+*.code-workspace
+connections.json
+*.db
+*.sqlite*

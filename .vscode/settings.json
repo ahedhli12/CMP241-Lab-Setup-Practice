@@ -1,0 +1,8 @@
+{
+  "github.copilot.enable": {
+    "*": true,
+    "sql": false
+  },
+  "chat.agent.enabled": false,
+  "github.copilot.nextEditSuggestions.enabled": false
+}
